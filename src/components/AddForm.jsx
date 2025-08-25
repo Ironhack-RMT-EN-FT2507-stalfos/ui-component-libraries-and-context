@@ -20,7 +20,7 @@ function AddForm() {
         <input type="text" name="content"/>
       </div>
 
-      <Button variant='primary'>Add new Book</Button>
+      <Button variant='danger'>Add new Book</Button>
 
     </form>
   )
