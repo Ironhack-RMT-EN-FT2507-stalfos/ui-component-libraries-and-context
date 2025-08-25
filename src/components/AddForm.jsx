@@ -1,4 +1,6 @@
 
+import Button from 'react-bootstrap/Button'
+
 function AddForm() {
   return (
     <form>
@@ -18,7 +20,7 @@ function AddForm() {
         <input type="text" name="content"/>
       </div>
 
-      <button>Add new Book</button>
+      <Button variant='success'>Add new Book</Button>
 
     </form>
   )
