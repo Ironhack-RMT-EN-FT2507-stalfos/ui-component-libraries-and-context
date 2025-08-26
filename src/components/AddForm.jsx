@@ -1,28 +1,33 @@
-
-import Button from 'react-bootstrap/Button'
+import { useContext } from 'react';
+import Button from 'react-bootstrap/Button';
+import Form from 'react-bootstrap/Form';
+import { ThemeContext } from '../context/theme.context';
 
 function AddForm() {
+
+  const { isDarkTheme } = useContext(ThemeContext)
+
   return (
-    <form>
+    <Form className='mx-5 p-2'>
       
-      <div>
-        <label htmlFor="title">Title</label>
-        <input type="text" name="title"/>
-      </div>
+      <Form.Group className="mb-3" data-bs-theme={isDarkTheme ? "dark" : "light"}>
+        <Form.Label htmlFor="title">Title</Form.Label>
+        <Form.Control type="text" name="title"/>
+      </Form.Group>
 
-      <div>
-        <label htmlFor="description">Description</label>
-        <input type="text" name="description"/>
-      </div>
+      <Form.Group className="mb-3" data-bs-theme={isDarkTheme ? "dark" : "light"}>
+        <Form.Label htmlFor="description">Description</Form.Label>
+        <Form.Control type="text" name="description"/>
+      </Form.Group>
 
-      <div>
-        <label htmlFor="content">Content</label>
-        <input type="text" name="content"/>
-      </div>
+      <Form.Group className="mb-3" data-bs-theme={isDarkTheme ? "dark" : "light"}>
+        <Form.Label htmlFor="content">Content</Form.Label>
+        <Form.Control type="text" name="content"/>
+      </Form.Group>
 
-      <Button variant='primary'>Add new Book</Button>
+      <Button variant="outline-success">Add new Book</Button>
 
-    </form>
+    </Form>
   )
 }
 
